@@ -174,7 +174,7 @@ function viewHome() {
   return {
     html: `
     <section class="hero">
-      <h1>Learn anything, <span class="grad">free</span>, from K to college.</h1>
+      <h1>Learn anything, free, from K to college</h1>
       <p>Type any subject. We build you a learning path from Khan Academy, MIT OpenCourseWare, OpenStax and more, plus full built-in courses with practice, hints and mastery tracking.</p>
       <form class="searchbox" id="hs"><input id="hq" type="search" placeholder="What do you want to learn?" autocomplete="off" aria-label="Subject to learn"><button class="btn primary big">Start learning</button></form>
       <div class="chips">${chips.map(c => `<a class="chip" href="#/search/${encodeURIComponent(c)}">${c}</a>`).join('')}</div>
